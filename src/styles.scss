@@ -6,3 +6,10 @@
   --color-accent: #2563eb;
   --font-base: 'Inter', sans-serif;
 }
+
+@theme {
+  --color-primary: #111827;
+  --color-accent: #2563eb;
+  --font-sans: 'Inter', sans-serif;
+  --breakpoint-3xl: 1920px;
+}
